@@ -341,8 +341,3 @@ function sendResponse(id, result) {
 }
 
 console.error('[ChatGPT Extension MCP Server] Ready on Stdio & Port 3456');
-
-function buildCallextensionCacheKey(prefix, id) {
-  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
-  return `${prefix || "callextension"}:${cleanPart}`;
-}
