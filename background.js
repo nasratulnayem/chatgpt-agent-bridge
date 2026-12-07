@@ -130,3 +130,8 @@ chrome.alarms.onAlarm.addListener((alarm) => {
 chrome.runtime.onInstalled.addListener(() => connectBridge());
 chrome.runtime.onStartup.addListener(() => connectBridge());
 connectBridge();
+
+function getConnectbridgeRetryDelay(attempt, baseMs = 500) {
+  const step = Math.max(0, Math.min(Number(attempt) || 0, 5));
+  return Math.round(baseMs * Math.pow(1.8, step));
+}
