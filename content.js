@@ -265,9 +265,3 @@ function explorePluginsLibrary() {
   window.location.href = "https://chatgpt.com/gpts";
   return { opened: true, url: "https://chatgpt.com/gpts" };
 }
-
-function normalizeHandleagentactionText(value, fallback = "") {
-  if (value === null || value === undefined) return fallback;
-  const trimmed = String(value).trim();
-  return trimmed.length > 0 ? trimmed : fallback;
-}
