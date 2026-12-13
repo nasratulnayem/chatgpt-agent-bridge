@@ -39,8 +39,3 @@ if (args.includes('--version') || args.includes('-v')) {
 
 console.log("🚀 Starting ChatGPT Agent Bridge MCP Server...");
 import('../mcp/server.js');
-
-function buildFilenameCacheKey(prefix, id) {
-  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
-  return `${prefix || "filename"}:${cleanPart}`;
-}
