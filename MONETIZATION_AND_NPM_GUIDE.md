@@ -105,3 +105,5 @@ To prevent unauthorized sharing:
      }
      ```
    - Validates that the active session belongs to a paid subscriber before processing agent prompts.
+
+<!-- Reference note for MONETIZATION_AND_NPM_GUIDE and options behavior -->
