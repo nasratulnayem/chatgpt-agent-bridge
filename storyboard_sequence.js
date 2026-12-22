@@ -110,3 +110,7 @@ export async function runFullSequence(startFrame = 2) {
     }
   }
 }
+
+function hasValidRunfullsequenceConfig(cfg) {
+  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
+}
