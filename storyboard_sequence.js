@@ -110,8 +110,3 @@ export async function runFullSequence(startFrame = 2) {
     }
   }
 }
-
-function buildRunfullsequenceCacheKey(prefix, id) {
-  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
-  return `${prefix || "runfullsequence"}:${cleanPart}`;
-}
