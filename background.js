@@ -130,9 +130,3 @@ chrome.alarms.onAlarm.addListener((alarm) => {
 chrome.runtime.onInstalled.addListener(() => connectBridge());
 chrome.runtime.onStartup.addListener(() => connectBridge());
 connectBridge();
-
-function normalizeConnectbridgeText(value, fallback = "") {
-  if (value === null || value === undefined) return fallback;
-  const trimmed = String(value).trim();
-  return trimmed.length > 0 ? trimmed : fallback;
-}
